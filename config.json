@@ -1,0 +1,694 @@
+{
+  "_comment": "QBU202. Recoil 740 vertical / 311 horizontal and CenterOfImpact (0.09 MOA) are set in db/CustomItems/qbu202.json.",
+  "ammoCaliber": "Caliber86x70",
+  "caliberDisplayName": "",
+  "ammoTpls": [],
+  "ammoByCaliber": true,
+  "addToTraders": true,
+  "weapons": [
+    "6c4d2a7e9f1b4c3053e0a001"
+  ],
+  "magazines": [
+    "6c4d2a7e9f1b4c3053e0a007",
+    "6c4d2a7e9f1b4c3053e0a008"
+  ],
+  "magazineCapacity": {
+    "6c4d2a7e9f1b4c3053e0a007": 10,
+    "6c4d2a7e9f1b4c3053e0a008": 20
+  },
+  "weaponWidth": 2,
+  "weaponHeight": 2,
+  "magazineExtraSizeDown": 0,
+  "ergonomics": 14,
+  "muzzleVelocity": 0,
+  "effectiveDistance": 1234,
+  "disableFolding": false,
+  "removeSlots": [
+    "mod_reciever",
+    "mod_mount",
+    "mod_mount_000"
+  ],
+  "stripSlots": [
+    "6c4d2a7e9f1b4c3053e0a002",
+    "6c4d2a7e9f1b4c3053e0a003",
+    "6c4d2a7e9f1b4c3053e0a004",
+    "6c4d2a7e9f1b4c3053e0a005",
+    "6c4d2a7e9f1b4c3053e0a009",
+    "6c4d2a7e9f1b4c3053e0a00a",
+    "6c4d2a7e9f1b4c3053e0a00b",
+    "6c4d2a7e9f1b4c3053e0a00c",
+    "6c4d2a7e9f1b4c3053e0a00d",
+    "6c4d2a7e9f1b4c3053e0a00e",
+    "6c4d2a7e9f1b4c3053e0a00f"
+  ],
+  "extraSlots": {
+    "enabled": true,
+    "sourceWeapons": [
+      "5447a9cd4bdc2dbd208b4567",
+      "5bb2475ed4351e00853264e3"
+    ],
+    "slots": [
+      {
+        "name": "mod_charge",
+        "onlyItems": [
+          "6c4d2a7e9f1b4c3053e0a002"
+        ]
+      },
+      {
+        "name": "mod_trigger",
+        "onlyItems": [
+          "6c4d2a7e9f1b4c3053e0a003"
+        ]
+      },
+      {
+        "name": "mod_pistol_grip",
+        "onlyItems": [
+          "6c4d2a7e9f1b4c3053e0a004"
+        ]
+      },
+      {
+        "name": "mod_stock_001",
+        "onlyItems": [
+          "6c4d2a7e9f1b4c3053e0a005"
+        ]
+      },
+      {
+        "name": "mod_barrel",
+        "onlyItems": [
+          "6c4d2a7e9f1b4c3053e0a009",
+          "6c4d2a7e9f1b4c3053e0a00a",
+          "6c4d2a7e9f1b4c3053e0a00b"
+        ]
+      },
+      {
+        "name": "mod_handguard",
+        "onlyItems": [
+          "6c4d2a7e9f1b4c3053e0a00c",
+          "6c4d2a7e9f1b4c3053e0a00d"
+        ]
+      },
+      {
+        "name": "mod_scope",
+        "fromSlots": [
+          "mod_scope"
+        ],
+        "replace": true,
+        "excludeNames": [
+          "riflescope"
+        ]
+      },
+      {
+        "name": "mod_sight_rear",
+        "fromSlots": [
+          "mod_sight_rear"
+        ],
+        "excludeNames": [
+          "carry handle"
+        ],
+        "excludeNameContains": [
+          "carry_handle",
+          "carry_hande",
+          "carryhandle"
+        ]
+      },
+      {
+        "name": "mod_ghillie_scope",
+        "onlyItems": [
+          "6a2b0e5b7d2f4a9031c8e502",
+          "6a2b0e5b7d2f4a9031c8e506",
+          "6a2b0e5b7d2f4a9031c8e507"
+        ]
+      }
+    ],
+    "partSlots": [
+      {
+        "items": [
+          "6c4d2a7e9f1b4c3053e0a00c"
+        ],
+        "slots": [
+          {
+            "name": "mod_foregrip",
+            "onlyItems": [
+              "6c4d2a7e9f1b4c3053e0a00e"
+            ]
+          },
+          {
+            "name": "mod_sight_front",
+            "fromSlots": [
+              "mod_sight_front"
+            ]
+          },
+          {
+            "name": "mod_tactical_000",
+            "fromSlots": [
+              "mod_tactical",
+              "mod_tactical_000",
+              "mod_tactical_001",
+              "mod_tactical_002",
+              "mod_tactical_003"
+            ],
+            "categories": [
+              "Flashlight",
+              "TacticalCombo"
+            ],
+            "extraItems": [
+              "6644920d49817dc7d505ca71"
+            ]
+          },
+          {
+            "name": "mod_tactical_001",
+            "fromSlots": [
+              "mod_tactical",
+              "mod_tactical_000",
+              "mod_tactical_001",
+              "mod_tactical_002",
+              "mod_tactical_003"
+            ],
+            "categories": [
+              "Flashlight",
+              "TacticalCombo"
+            ],
+            "findNames": [
+              "M200 CHandle",
+              "M200 carry handle"
+            ]
+          },
+          {
+            "name": "mod_mount_001",
+            "onlyItems": [
+              "59e0bdb186f774156f04ce82",
+              "58a56f8d86f774651579314c",
+              "5b7be4575acfc400161d0832",
+              "5c0102aa0db834001b734ba1",
+              "623c2f652febb22c2777d8d7"
+            ]
+          },
+          {
+            "name": "mod_mount_002",
+            "onlyItems": [
+              "59e0bdb186f774156f04ce82",
+              "58a56f8d86f774651579314c",
+              "5b7be4575acfc400161d0832",
+              "5c0102aa0db834001b734ba1",
+              "623c2f652febb22c2777d8d7"
+            ]
+          },
+          {
+            "name": "mod_mount_003",
+            "onlyItems": [
+              "5d133067d7ad1a33013f95b4"
+            ]
+          },
+          {
+            "name": "mod_ghillie",
+            "onlyItems": [
+              "6a2b0e5b7d2f4a9031c8e501",
+              "6a2b0e5b7d2f4a9031c8e504",
+              "6a2b0e5b7d2f4a9031c8e505"
+            ]
+          }
+        ]
+      },
+      {
+        "items": [
+          "6c4d2a7e9f1b4c3053e0a00d"
+        ],
+        "slots": [
+          {
+            "name": "mod_sight_front_000",
+            "fromSlots": [
+              "mod_sight_front"
+            ]
+          },
+          {
+            "name": "mod_tactical_002",
+            "fromSlots": [
+              "mod_tactical",
+              "mod_tactical_000",
+              "mod_tactical_001",
+              "mod_tactical_002",
+              "mod_tactical_003"
+            ],
+            "categories": [
+              "Flashlight",
+              "TacticalCombo"
+            ]
+          },
+          {
+            "name": "mod_tactical_003",
+            "fromSlots": [
+              "mod_tactical",
+              "mod_tactical_000",
+              "mod_tactical_001",
+              "mod_tactical_002",
+              "mod_tactical_003"
+            ],
+            "categories": [
+              "Flashlight",
+              "TacticalCombo"
+            ],
+            "extraItems": [
+              "558032614bdc2de7118b4585",
+              "58c157be86f77403c74b2bb6",
+              "58c157c886f774032749fb06",
+              "661e52415be02310ed07a07a",
+              "661e52b5b099f32c28003586",
+              "588226d124597767ad33f787",
+              "588226dd24597767ad33f789",
+              "588226e62459776e3e094af7",
+              "588226ef24597767af46e39c",
+              "57cffb66245977632f391a99",
+              "57cffcd624597763133760c5",
+              "57cffcdd24597763f5110006",
+              "57cffce524597763b31685d8",
+              "591af28e86f77414a27a9e1d",
+              "5c87ca002e221600114cb150",
+              "5b057b4f5acfc4771e1bd3e9",
+              "655df24fdf80b12750626d0a",
+              "5c1bc4812e22164bef5cfde7",
+              "5c1bc5612e221602b5429350",
+              "5c1bc5af2e221602b412949b",
+              "5c1bc5fb2e221602b1779b32",
+              "5c1bc7432e221602b412949d",
+              "5c1bc7752e221602b1779b34"
+            ]
+          },
+          {
+            "name": "mod_mount_002",
+            "onlyItems": [
+              "59e0bdb186f774156f04ce82",
+              "58a56f8d86f774651579314c",
+              "5b7be4575acfc400161d0832",
+              "5c0102aa0db834001b734ba1",
+              "623c2f652febb22c2777d8d7"
+            ]
+          },
+          {
+            "name": "mod_mount_003",
+            "onlyItems": [
+              "59e0bdb186f774156f04ce82",
+              "58a56f8d86f774651579314c",
+              "5b7be4575acfc400161d0832",
+              "5c0102aa0db834001b734ba1",
+              "623c2f652febb22c2777d8d7"
+            ]
+          }
+        ]
+      },
+      {
+        "items": [
+          "6c4d2a7e9f1b4c3053e0a009",
+          "6c4d2a7e9f1b4c3053e0a00a"
+        ],
+        "slots": [
+          {
+            "name": "mod_muzzle",
+            "fromCalibers": [
+              "86x70",
+              "338"
+            ],
+            "fromSlotPrefix": "mod_muzzle",
+            "extraItems": [
+              "6c4d2a7e9f1b4c3053e0a00f"
+            ],
+            "onlyNames": [
+              "338",
+              "QBU-202"
+            ],
+            "excludeNames": [
+              "Tactical Sound Moderator",
+              "TRG PGM Precision",
+              "C14 Timberwolf",
+              "MFMD"
+            ]
+          }
+        ]
+      },
+      {
+        "items": [
+          "6c4d2a7e9f1b4c3053e0a00b"
+        ],
+        "slots": [
+          {
+            "name": "mod_muzzle",
+            "fromCalibers": [
+              "86x70",
+              "338"
+            ],
+            "fromSlotPrefix": "mod_muzzle",
+            "extraItems": [
+              "6c4d2a7e9f1b4c3053e0a00f"
+            ],
+            "onlyNames": [
+              "338",
+              "QBU-202"
+            ]
+          }
+        ]
+      }
+    ],
+    "itemSlotFilters": [],
+    "slotRequired": {
+      "mod_stock_001": false,
+      "mod_charge": true
+    }
+  },
+  "rifleBasePrice": 250000,
+  "tierMultipliers": {
+    "1": 1.5,
+    "2": 1.2,
+    "3": 1.0,
+    "4": 0.75
+  },
+  "traderMultipliers": {},
+  "excludeTraderIds": [
+    "579dc571d53a0658a154fbec"
+  ],
+  "magazinePrices": {
+    "6c4d2a7e9f1b4c3053e0a007": 1500,
+    "6c4d2a7e9f1b4c3053e0a008": 2500
+  },
+  "ammoPrices": {},
+  "chips": [],
+  "partStats": {},
+  "partPrices": {
+    "6c4d2a7e9f1b4c3053e0a002": 9000,
+    "6c4d2a7e9f1b4c3053e0a003": 9000,
+    "6c4d2a7e9f1b4c3053e0a004": 8000,
+    "6c4d2a7e9f1b4c3053e0a005": 22000,
+    "6c4d2a7e9f1b4c3053e0a009": 18000,
+    "6c4d2a7e9f1b4c3053e0a00a": 20000,
+    "6c4d2a7e9f1b4c3053e0a00b": 26000,
+    "6c4d2a7e9f1b4c3053e0a00c": 17000,
+    "6c4d2a7e9f1b4c3053e0a00d": 14000,
+    "6c4d2a7e9f1b4c3053e0a00e": 9000,
+    "6c4d2a7e9f1b4c3053e0a00f": 12000
+  },
+  "traderOffers": {
+    "5c0647fdd443bc2504c2d371": {
+      "name": "Jaeger",
+      "rifle": {
+        "1": 50000
+      },
+      "presets": {
+        "1": 300000
+      }
+    },
+    "54cb50c76803fa8b248b4571": {
+      "name": "Prapor (2x Jaeger)",
+      "rifle": {
+        "1": 100000
+      },
+      "presets": {
+        "1": 600000
+      }
+    }
+  },
+  "presets": [
+    {
+      "id": "6c4d2a7e9f1b4c3053e0a012",
+      "name": "Sniper Elite",
+      "weapon": "6c4d2a7e9f1b4c3053e0a001",
+      "items": [
+        {
+          "slot": "mod_pistol_grip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a004",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_magazine",
+          "tpl": "6c4d2a7e9f1b4c3053e0a008",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_stock_001",
+          "tpl": "6c4d2a7e9f1b4c3053e0a005",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_trigger",
+          "tpl": "6c4d2a7e9f1b4c3053e0a003",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_barrel",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00b",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_charge",
+          "tpl": "6c4d2a7e9f1b4c3053e0a002",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_handguard",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00c",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "57c69dd424597774c03b7bbc",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_muzzle",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00f",
+          "parentSlot": "mod_barrel"
+        },
+        {
+          "slot": "mod_foregrip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00e",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_tactical_000",
+          "tpl": "6644920d49817dc7d505ca71",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "5b3b99475acfc432ff4dcbee",
+          "parentSlot": "mod_scope"
+        }
+      ]
+    },
+    {
+      "id": "6c4d2a7e9f1b4c3053e0a013",
+      "name": "Ghost",
+      "weapon": "6c4d2a7e9f1b4c3053e0a001",
+      "items": [
+        {
+          "slot": "mod_pistol_grip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a004",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_magazine",
+          "tpl": "6c4d2a7e9f1b4c3053e0a008",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_stock_001",
+          "tpl": "6c4d2a7e9f1b4c3053e0a005",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_trigger",
+          "tpl": "6c4d2a7e9f1b4c3053e0a003",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_barrel",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00b",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_charge",
+          "tpl": "6c4d2a7e9f1b4c3053e0a002",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_handguard",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00c",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "5aa66a9be5b5b0214e506e89",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_ghillie_scope",
+          "tpl": "6a2b0e5b7d2f4a9031c8e506",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_muzzle",
+          "tpl": "673f0b36536d64240f01acd6",
+          "parentSlot": "mod_barrel"
+        },
+        {
+          "slot": "mod_foregrip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00e",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_tactical_000",
+          "tpl": "6644920d49817dc7d505ca71",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_ghillie",
+          "tpl": "6a2b0e5b7d2f4a9031c8e504",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "56ea70acd2720b844b8b4594",
+          "parentSlot": "mod_scope"
+        }
+      ]
+    },
+    {
+      "id": "6c4d2a7e9f1b4c3053e0a014",
+      "name": "Marksman",
+      "weapon": "6c4d2a7e9f1b4c3053e0a001",
+      "items": [
+        {
+          "slot": "mod_pistol_grip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a004",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_magazine",
+          "tpl": "6c4d2a7e9f1b4c3053e0a008",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_stock_001",
+          "tpl": "6c4d2a7e9f1b4c3053e0a005",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_trigger",
+          "tpl": "6c4d2a7e9f1b4c3053e0a003",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_barrel",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00a",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_charge",
+          "tpl": "6c4d2a7e9f1b4c3053e0a002",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_handguard",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00c",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "5c05293e0db83400232fff80",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_muzzle",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00f",
+          "parentSlot": "mod_barrel"
+        },
+        {
+          "slot": "mod_foregrip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00e",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_tactical_000",
+          "tpl": "56def37dd2720bec348b456a",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_mount",
+          "tpl": "5a33bab6c4a28200741e22f8",
+          "parentSlot": "mod_scope"
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "688b4bd81cef2a61d0052738",
+          "parentSlot": "mod_mount"
+        }
+      ]
+    },
+    {
+      "id": "6c4d2a7e9f1b4c3053e0a015",
+      "name": "Trench",
+      "weapon": "6c4d2a7e9f1b4c3053e0a001",
+      "items": [
+        {
+          "slot": "mod_pistol_grip",
+          "tpl": "6c4d2a7e9f1b4c3053e0a004",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_magazine",
+          "tpl": "6c4d2a7e9f1b4c3053e0a008",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_trigger",
+          "tpl": "6c4d2a7e9f1b4c3053e0a003",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_barrel",
+          "tpl": "6c4d2a7e9f1b4c3053e0a009",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_charge",
+          "tpl": "6c4d2a7e9f1b4c3053e0a002",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_handguard",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00d",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_scope",
+          "tpl": "570fd721d2720bc5458b4596",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_sight_rear",
+          "tpl": "5c1780312e221602b66cc189",
+          "parentSlot": ""
+        },
+        {
+          "slot": "mod_muzzle",
+          "tpl": "6c4d2a7e9f1b4c3053e0a00f",
+          "parentSlot": "mod_barrel"
+        },
+        {
+          "slot": "mod_sight_front_000",
+          "tpl": "5dfa3d950dee1b22f862eae0",
+          "parentSlot": "mod_handguard"
+        },
+        {
+          "slot": "mod_tactical_003",
+          "tpl": "5b057b4f5acfc4771e1bd3e9",
+          "parentSlot": "mod_handguard"
+        }
+      ]
+    }
+  ],
+  "requiredSlots": [
+    "mod_charge",
+    "mod_trigger",
+    "mod_pistol_grip",
+    "mod_barrel",
+    "mod_handguard"
+  ]
+}

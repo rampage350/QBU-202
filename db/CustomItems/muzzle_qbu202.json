@@ -1,0 +1,34 @@
+{
+  "6c4d2a7e9f1b4c3053e0a00f": {
+    "itemTplToClone": "5fc23636016cce60e8341b05",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_muzzle_brake.bundle",
+        "rcid": ""
+      },
+      "Recoil": -10,
+      "Velocity": 1,
+      "Ergonomics": -1,
+      "ExaminedByDefault": true,
+      "Weight": 0.15,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "fleaPriceRoubles": 12000,
+    "handbookPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "QBU-202 muzzle brake",
+        "shortName": "QBU Brake",
+        "description": "Muzzle brake of the QBU-202."
+      }
+    }
+  }
+}

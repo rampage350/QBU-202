@@ -1,0 +1,183 @@
+{
+  "6c4d2a7e9f1b4c3053e0a001": {
+    "itemTplToClone": "5fc22d7c187fea44d52eda44",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/weapon_qbu202.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "qbu202/weapon_qbu202.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.2,
+      "RecoilForceUp": 700,
+      "RecoilForceBack": 300,
+      "ExaminedByDefault": true,
+      "Width": 5,
+      "Height": 1,
+      "Foldable": true,
+      "FoldedSlot": "mod_stock_001",
+      "Slots": [
+        {
+          "_id": "6c4d2a7e9f1b4c3053e0b000",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "6c4d2a7e9f1b4c3053e0a001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "55d4b9964bdc2d1d4e8b456e",
+                  "571659bb2459771fb2755a12",
+                  "602e71bd53a60014f9705bfa",
+                  "6113c3586c780c1e710c90bc",
+                  "6113cc78d3a39d50044c065a",
+                  "6113cce3d92c473c770200c7",
+                  "5cc9bcaed7f00c011c04e179",
+                  "5bb20e18d4351e00320205d5",
+                  "5bb20e0ed4351e3bac1212dc",
+                  "6193dcd0f8ee7e52e4210a28",
+                  "5d025cc1d7ad1a53845279ef",
+                  "5c6d7b3d2e221600114c9b7d",
+                  "57c55efc2459772d2c6271e7",
+                  "57af48872459771f0b2ebf11",
+                  "57c55f092459772d291a8463",
+                  "57c55f112459772d28133310",
+                  "57c55f172459772d27602381",
+                  "5a339805c4a2826c6e06d73d",
+                  "55802f5d4bdc2dac148b458f",
+                  "5d15cf3bd7ad1a67e71518b2",
+                  "59db3a1d86f77429e05b4e92",
+                  "5fbcbd6c187fea44d52eda14",
+                  "59db3acc86f7742a2c4ab912",
+                  "59db3b0886f77429d72fb895",
+                  "615d8faecabb9b7ad90f4d5d",
+                  "5b07db875acfc40dc528a5f6",
+                  "63f5feead259b42f0b4d6d0f",
+                  "652911675ae2ae97b80fdf3c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6c4d2a7e9f1b4c3053e0b001",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6c4d2a7e9f1b4c3053e0a001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "5fc23426900b1d5091531e15"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "6c4d2a7e9f1b4c3053e0b002",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock_001",
+          "_parent": "6c4d2a7e9f1b4c3053e0a001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a33ca0fc4a282000d72292f",
+                  "5c0faeddd174af02a962601f",
+                  "5649be884bdc2d79388b4577",
+                  "5d120a10d7ad1a4e1026ba85",
+                  "5b0800175acfc400153aebd4",
+                  "5bb20e58d4351e00320205d7",
+                  "5947e98b86f774778f1448bc",
+                  "5947eab886f77475961d96c5",
+                  "5c793fb92e221644f31bfb64",
+                  "5c793fc42e221600114ca25d",
+                  "638de3603a1a4031d8260b8c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6c4d2a7e9f1b4c3053e0b003",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "6c4d2a7e9f1b4c3053e0a001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5fc278107283c4046c581489"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_name": "mod_trigger",
+          "_id": "6c4d2a7e9f1b4c3053e0b010",
+          "_parent": "6c4d2a7e9f1b4c3053e0a001",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "6c4d2a7e9f1b4c3053e0a003"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_barrel",
+          "_id": "6c4d2a7e9f1b4c3053e0b011",
+          "_parent": "6c4d2a7e9f1b4c3053e0a001",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "6c4d2a7e9f1b4c3053e0a009",
+                  "6c4d2a7e9f1b4c3053e0a00a",
+                  "6c4d2a7e9f1b4c3053e0a00b"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "parentId": "5447b6194bdc2d67278b4567",
+    "handbookParentId": "5b5f798886f77447ed5636b5",
+    "fleaPriceRoubles": 40000,
+    "handbookPriceRoubles": 32000,
+    "locales": {
+      "en": {
+        "name": "QBU-202 8.6×70mm (.338 Lapua Magnum) Bolt-Action Rifle",
+        "shortName": "QBU-202",
+        "description": "Receiver of the QBU-202 and the base of the rifle. Built-in top rail (scope / mount slots). Add bolt, trigger, grip, stock, barrel, handguard and a magazine."
+      }
+    }
+  }
+}

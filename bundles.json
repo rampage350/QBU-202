@@ -1,0 +1,21 @@
+{
+  "manifest": [
+    { "key": "qbu202/qbu202_shared.bundle", "dependencyKeys": [] },
+    { "key": "qbu202/qbu202_receiver.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_bolt.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_trigger.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_pistol_grip.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_stock.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_stock_folded.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/mag_qbu202_standard.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/mag_qbu202_extended.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_barrel_extra_short.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_barrel_short.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_barrel_long.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_handguard_standard.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_handguard_short.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_tactical_grip.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/qbu202_muzzle_brake.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] },
+    { "key": "qbu202/weapon_qbu202.bundle", "dependencyKeys": ["qbu202/qbu202_shared.bundle"] }
+  ]
+}

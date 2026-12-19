@@ -1,0 +1,325 @@
+{
+  "6c4d2a7e9f1b4c3053e0a002": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_bolt.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.3,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": 0,
+      "Recoil": 0,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 9000,
+    "handbookPriceRoubles": 7200,
+    "locales": {
+      "en": {
+        "name": "QBU-202 bolt / charging handle",
+        "shortName": "QBU Bolt",
+        "description": "Bolt group of the QBU-202."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a003": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_trigger.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.2,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": 1,
+      "Recoil": 0,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 9000,
+    "handbookPriceRoubles": 7200,
+    "locales": {
+      "en": {
+        "name": "QBU-202 trigger group",
+        "shortName": "QBU Trigger",
+        "description": "Trigger group of the QBU-202."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a004": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_pistol_grip.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.15,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": 4,
+      "Recoil": -2,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 8000,
+    "handbookPriceRoubles": 6400,
+    "locales": {
+      "en": {
+        "name": "QBU-202 pistol grip",
+        "shortName": "QBU Grip",
+        "description": "Pistol grip of the QBU-202."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a005": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_stock.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.9,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 8,
+      "Recoil": -10,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 1,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "Foldable": true,
+      "Retractable": false,
+      "FoldedSlot": "",
+      "SizeReduceRight": 1,
+      "HeatFactor": 1,
+      "CoolFactor": 1,
+      "DurabilityBurnModificator": 1
+    },
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 22000,
+    "handbookPriceRoubles": 17600,
+    "locales": {
+      "en": {
+        "name": "QBU-202 folding stock",
+        "shortName": "QBU Stock",
+        "description": "Folding stock of the QBU-202."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a009": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_barrel_extra_short.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.5,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 6,
+      "Recoil": 6,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 2,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "Velocity": -9,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 18000,
+    "handbookPriceRoubles": 14400,
+    "locales": {
+      "en": {
+        "name": "QBU-202 barrel 8\"",
+        "shortName": "QBU Barrel XS",
+        "description": "Extra short QBU-202 barrel."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a00a": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_barrel_short.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.7,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 3,
+      "Recoil": 2,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 2,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "Velocity": -4,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 16000,
+    "locales": {
+      "en": {
+        "name": "QBU-202 barrel 12\"",
+        "shortName": "QBU Barrel S",
+        "description": "Short QBU-202 barrel."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a00b": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_barrel_long.bundle",
+        "rcid": ""
+      },
+      "Weight": 1.0,
+      "Width": 3,
+      "Height": 1,
+      "Ergonomics": -4,
+      "Recoil": -6,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 3,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "Velocity": 5,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 26000,
+    "handbookPriceRoubles": 20800,
+    "locales": {
+      "en": {
+        "name": "QBU-202 barrel 20\"",
+        "shortName": "QBU Barrel L",
+        "description": "Long QBU-202 barrel."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a00c": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_handguard_standard.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.6,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": -2,
+      "Recoil": -2,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 2,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 17000,
+    "handbookPriceRoubles": 13600,
+    "locales": {
+      "en": {
+        "name": "QBU-202 handguard (standard)",
+        "shortName": "QBU HG Std",
+        "description": "Standard QBU-202 handguard with rail slots."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a00d": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_handguard_short.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.4,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 1,
+      "Recoil": 0,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 1,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 14000,
+    "handbookPriceRoubles": 11200,
+    "locales": {
+      "en": {
+        "name": "QBU-202 handguard (short)",
+        "shortName": "QBU HG Short",
+        "description": "Short QBU-202 handguard."
+      }
+    }
+  },
+  "6c4d2a7e9f1b4c3053e0a00e": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "qbu202/qbu202_tactical_grip.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.2,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": 5,
+      "Recoil": -7,
+      "ExaminedByDefault": true,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ConflictingItems": [
+        "5d133067d7ad1a33013f95b4"
+      ],
+      "ExtraSizeForceAdd": false
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 9000,
+    "handbookPriceRoubles": 7200,
+    "locales": {
+      "en": {
+        "name": "QBU-202 tactical grip",
+        "shortName": "QBU Grip T",
+        "description": "Vertical grip for the QBU-202 handguard."
+      }
+    }
+  }
+}
